@@ -16,3 +16,8 @@ You may also manual trigger the ping again at the App/Plugin/Settings.
 1. Download the ping_visualizer folder into your Decent tablet, put to the path de1app/plugins.
 2. Restart the DE1app.
 3. Go to App, extension/plugin, enabled the ping_visualizer and edit the url to your own visualizer server.
+
+### You may also change your url in the plugin.tcl file, at line 18:
+```
+set settings(target_url) "https://localhost:3000"
+```
